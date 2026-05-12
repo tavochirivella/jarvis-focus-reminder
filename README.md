@@ -9,6 +9,10 @@ rol_documental: entrypoint
 
 MVP web sin IA para repetir por voz una frase o tarea durante una cuenta regresiva. Usa Vite, React, TypeScript y la Web Speech API nativa del navegador.
 
+## URL publica
+
+https://jarvis-focus-reminder.netlify.app
+
 ## Uso local
 
 ```bash

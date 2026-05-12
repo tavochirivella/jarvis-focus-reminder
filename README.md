@@ -58,3 +58,4 @@ La salida queda en `dist/`.
 - La voz usa `window.speechSynthesis` y `SpeechSynthesisUtterance`.
 - Antes de cada lectura se llama `speechSynthesis.cancel()` para evitar voces superpuestas.
 - Los timers se limpian al pausar, detener y desmontar el componente.
+- Los hooks de cierre de Jarvis no usan esta Web Speech API; usan voz local de Windows desde `Sistemas/apps/jarvis-asistente/hooks/speak.py`.
